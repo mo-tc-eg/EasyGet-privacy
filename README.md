@@ -1,2 +1,2 @@
-# EasyGet-privacy
+# EasyGet-privacy.
 سياسة الخصوصية - EasyGet
